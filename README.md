@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Modern Weather Dashboard ⛅️
 
-## Getting Started
+A beautiful, production-ready weather application built with Next.js 14, TypeScript, and Tailwind CSS. It fetches real-time data from OpenWeatherMap and provides a seamless user experience with glassmorphism UI, search history, and light/dark themes.
 
-First, run the development server:
+## 🚀 Features
+- **Real-time Weather Data**: Current temperature, feels like, humidity, wind speed, and dynamic icons.
+- **Search History**: Automatically saves recent successful searches locally (limits to 10 latest).
+- **Interactive UI**: Glassmorphism aesthetic with gradient backgrounds.
+- **Robust Error Handling**: Handles network failures, invalid cities, and empty inputs gracefully.
+- **Dark Mode**: System-aware with manual override toggle.
+- **Unit Switching**: Seamlessly switch between Metric (°C, m/s) and Imperial (°F, mph).
+- **Responsive**: Fully optimized for mobile, tablet, and desktop viewing.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛠️ Tech Stack
+- **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+- **Language**: [TypeScript](https://www.typescriptlang.org/) (Strict Mode)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **API**: [OpenWeatherMap API](https://openweathermap.org/api)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 💻 macOS Setup Instructions
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Follow these instructions to get the project running natively on your macOS environment.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Prerequisites
+1. Ensure you have **Node.js** installed (v18.17+ recommended). You can verify by opening your Terminal and running:
+   ```bash
+   node -v
+   npm -v
